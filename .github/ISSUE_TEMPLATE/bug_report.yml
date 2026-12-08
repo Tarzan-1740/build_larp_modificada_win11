@@ -1,0 +1,53 @@
+name: Bug report
+description: Something crashed, looks wrong or won't start
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! The session log in `logs\` is the most useful thing you can attach.
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: Launcher
+      options:
+        - 0-Jugar-SeriesX.bat
+        - 3-Play-…-KBM.bat
+        - 4-Play-…-Gamepad-Xbox.bat
+        - 5-Play-…-Gamepad-PS.bat
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU and VRAM
+      placeholder: RTX 4070, 12 GB
+    validations:
+      required: true
+  - type: input
+    id: driver
+    attributes:
+      label: NVIDIA driver version
+      placeholder: "566.36"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected, what you saw, and where in the game.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Drag the session's `.log` file from `logs\` here.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I ran `2-Fix-NVIDIA-ShaderHeap-RunAsAdmin.bat` as administrator
+        - label: Hardware-accelerated GPU scheduling is on
+        - label: I'm not using the *Untested* ultra settings in F10
