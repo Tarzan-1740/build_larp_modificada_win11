@@ -35,7 +35,7 @@
 - 🔍 **Auditable.** Every change is listed with its commit, the source is on the `codigo` branch, and every
   binary has a SHA-256.
 
-## 🖼️ The shadow fix
+## 🌗 The shadow fix
 
 <img src=".github/assets/shadow-fix.svg" alt="Before: sunlit ground shows a checkerboard of dark and light tiles. After: clean shadows." width="100%">
 
@@ -74,9 +74,9 @@ PR #3121 they render clean.</sub>
 | Launcher | Console | Controls | Settings |
 |---|---|---|---|
 | ⭐ `0-Jugar-SeriesX.bat` | Series X | LARP default | 1440p · DLSS Quality · DLSS FG 2x · 60 fps cap · 4,000 MB streaming |
-| `3-Play-SeriesX-KBM.bat` · `3-Play-SeriesS-KBM.bat` | X · S | Keyboard and mouse | LARP defaults |
-| `4-Play-SeriesX-Gamepad-Xbox.bat` · `4-Play-SeriesS-Gamepad-Xbox.bat` | X · S | Xbox controller | LARP defaults |
-| `5-Play-SeriesX-Gamepad-PS.bat` · `5-Play-SeriesS-Gamepad-PS.bat` | X · S | PlayStation controller | LARP defaults |
+| `3-Play-SeriesX-KBM.bat`<br>`3-Play-SeriesS-KBM.bat` | X · S | Keyboard and mouse | LARP defaults |
+| `4-Play-SeriesX-Gamepad-Xbox.bat`<br>`4-Play-SeriesS-Gamepad-Xbox.bat` | X · S | Xbox controller | LARP defaults |
+| `5-Play-SeriesX-Gamepad-PS.bat`<br>`5-Play-SeriesS-Gamepad-PS.bat` | X · S | PlayStation controller | LARP defaults |
 
 If your monitor isn't 1440p, change `LARP_RESOLUTION` inside `0-Jugar-SeriesX.bat`. LARP accepts `3840x2160`,
 `5120x1440`, `3440x1440`, `2560x1440`, `1920x1080`, `1664x936` and `1280x720`.

@@ -37,7 +37,7 @@
 - 🔍 **Se puede revisar.** Cada cambio sale con su commit, el código está en la rama `codigo` y cada binario
   tiene su SHA-256.
 
-## 🖼️ El arreglo de las sombras
+## 🌗 El arreglo de las sombras
 
 <img src=".github/assets/shadow-fix.es.svg" alt="Antes: el suelo al sol sale a cuadros claros y oscuros. Después: sombras limpias." width="100%">
 
@@ -76,9 +76,9 @@ PR #3121 salen limpias.</sub>
 | Lanzador | Consola | Controles | Ajustes |
 |---|---|---|---|
 | ⭐ `0-Jugar-SeriesX.bat` | Series X | Los de LARP | 1440p · DLSS calidad · FG de DLSS 2x · tope 60 · 4.000 MB de streaming |
-| `3-Play-SeriesX-KBM.bat` · `3-Play-SeriesS-KBM.bat` | X · S | Teclado y ratón | Los de LARP |
-| `4-Play-SeriesX-Gamepad-Xbox.bat` · `4-Play-SeriesS-Gamepad-Xbox.bat` | X · S | Mando de Xbox | Los de LARP |
-| `5-Play-SeriesX-Gamepad-PS.bat` · `5-Play-SeriesS-Gamepad-PS.bat` | X · S | Mando de PlayStation | Los de LARP |
+| `3-Play-SeriesX-KBM.bat`<br>`3-Play-SeriesS-KBM.bat` | X · S | Teclado y ratón | Los de LARP |
+| `4-Play-SeriesX-Gamepad-Xbox.bat`<br>`4-Play-SeriesS-Gamepad-Xbox.bat` | X · S | Mando de Xbox | Los de LARP |
+| `5-Play-SeriesX-Gamepad-PS.bat`<br>`5-Play-SeriesS-Gamepad-PS.bat` | X · S | Mando de PlayStation | Los de LARP |
 
 Si tu pantalla no es 1440p, cambia `LARP_RESOLUTION` dentro de `0-Jugar-SeriesX.bat`. LARP acepta `3840x2160`,
 `5120x1440`, `3440x1440`, `2560x1440`, `1920x1080`, `1664x936` y `1280x720`.
