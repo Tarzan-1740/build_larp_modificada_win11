@@ -9,12 +9,15 @@ Windows.** El juego NO va incluido.
 ## La primera vez
 
 1. Descarga el repo (**Code → Download ZIP**, o `git clone`) y descomprímelo en un disco con sitio: la caché de
-   shaders ocupa unos 10 GB.
+   shaders ocupa unos 15 GB.
 2. **`1-Select-Game-Folder.bat`**: elige la carpeta del juego (la que tiene `game_scarlett_master.exe`).
 3. **`2-Fix-NVIDIA-ShaderHeap-RunAsAdmin.bat`**, con clic derecho → *Ejecutar como administrador*, una sola vez:
    ajusta la memoria de shaders del driver de NVIDIA (evita cuelgues de la gráfica).
 4. Opcional: **`2b-Optional-Defender-Exclusion-RunAsAdmin.bat`** como administrador, para que Defender no escanee
    la caché.
+5. En Windows, activa la **programación de GPU acelerada por hardware** (Configuración → Sistema → Pantalla →
+   Gráficos → configuración de gráficos avanzada o predeterminada) y reinicia; y en la BIOS, **Resizable BAR**. La
+   generación de fotogramas de DLSS necesita lo primero, y la guía de LARP pide los dos.
 
 ## Jugar
 
@@ -23,7 +26,7 @@ Windows.** El juego NO va incluido.
   que no se llene una gráfica de 16 GB). Si tu pantalla no es 1440p, cambia `LARP_RESOLUTION` dentro del `.bat`.
 - `3-…`, `4-…` y `5-…`: las plantillas de LARP (teclado y ratón, mando de Xbox o de PlayStation; Series S o X), sin
   esos ajustes.
-- La primera vez compila todos los shaders y la espera en el menú puede ser larga; las siguientes, no.
+- La primera vez compila todos los shaders y se queda varios minutos en el menú; las siguientes, no.
 - En el juego: F10 ajustes, F9 panel, F7 primera persona, Alt+Enter pantalla completa. Para salir, cierra la ventana.
 - Cada partida deja su registro en `logs\`.
 - Los ajustes en ultra de F10 (los de la sección *Untested*) NO valen: en Linux sacaron una rejilla de puntos en el
