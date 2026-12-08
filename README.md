@@ -1,6 +1,6 @@
 # Build de LARP modificada (Windows 11, NVIDIA)
 
-Copia privada de mi build de GTA VI para PC, preparada para Windows 11 con una NVIDIA RTX. **No compartir.**
+Copia de mi build de GTA VI para PC, preparada para Windows 11 con una NVIDIA RTX. **No compartir.**
 
 Es la misma build que uso en Linux (`larp-l124-p6`: LARP 1.2.4 + el arreglo de las sombras a cuadros de la PR #3121
 de larpcity/larp + nuestros parches), con la carpeta montada como el paquete de Windows de LARP. **Sin probar en
