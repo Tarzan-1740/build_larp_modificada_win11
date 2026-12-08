@@ -1,4 +1,4 @@
-# Build privada (Windows 11, NVIDIA)
+# Build de LARP modificada (Windows 11, NVIDIA)
 
 Copia privada de mi build de GTA VI para PC, preparada para Windows 11 con una NVIDIA RTX. **No compartir.**
 
